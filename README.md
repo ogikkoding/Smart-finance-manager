@@ -10,6 +10,13 @@
 
 ---
 
+🚀 **Live Demo:** [Try OGIKFINANC](https://ogikkodingsmartfinanc.free.je/login.php)
+
+🌐 **Website:** [ogikkodingsmartfinanc.free.je](https://ogikkodingsmartfinanc.free.je/login.php)
+
+---
+
+
 # 📖 Overview
 
 OGIKFINANC is a web-based personal finance management application designed to help users organize and monitor their daily financial activities.
