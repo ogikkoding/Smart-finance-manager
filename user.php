@@ -36,7 +36,7 @@ $url = isset($_GET['url']) ? $_GET['url'] : "";
     <!-- Sidebar -->
     <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
       <!-- Logo -->
-      <a class="sidebar-brand d-flex align-items-center justify-content-center" href="user.php">
+      <a class="sidebar-brand d-flex align-items-center justify-content-center" href="?url=dashboard">
         <div class="sidebar-brand-icon rotate-n-15">
           <i class="fas fa-wallet"></i>
         </div>
@@ -80,7 +80,7 @@ $url = isset($_GET['url']) ? $_GET['url'] : "";
       <li class="nav-item <?= ($url == "notes") ? "active" : "" ?>">
         <a class="nav-link" href="?url=notes">
           <i class="fas fa-book"></i>
-          <span>Note</span>
+          <span>Notes</span>
         </a>
       </li>
 
@@ -125,7 +125,6 @@ $url = isset($_GET['url']) ? $_GET['url'] : "";
           </h4>
         </nav>
         <div class="container-fluid">
-
 
 
           <!-- AKSES MENU SIDE BAR-->
@@ -190,7 +189,7 @@ $url = isset($_GET['url']) ? $_GET['url'] : "";
             <span>
               Copyright &copy;
               <?= date('Y'); ?>
-              OGIKFINANC
+              OGIKBOY
             </span>
           </div>
         </div>
@@ -208,7 +207,6 @@ $url = isset($_GET['url']) ? $_GET['url'] : "";
   <a class="scroll-to-top rounded" href="#page-top">
     <i class="fas fa-angle-up"></i>
   </a>
-
   <script src="vendor/jquery/jquery.min.js"></script>
   <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="vendor/jquery-easing/jquery.easing.min.js"></script>

@@ -31,7 +31,6 @@ $dataDana = mysqli_fetch_assoc($queryDana);
 <!-- ======================================
             CARD DANA
 ======================================= -->
-
 <div class="card shadow mb-4">
   <div class="card-header bg-success text-white">
     <h5 class="mb-0">
