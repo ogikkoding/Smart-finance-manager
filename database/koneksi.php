@@ -1,7 +1,7 @@
 <?php
-$host = "localhost";
+$host = "MYSQL-SERVER";
 $user = "root";
-$pass = "";
+$pass = "BoyMysql_2026!";
 $db   = "ogikfinanc";
 
 $conn = mysqli_connect($host, $user, $pass, $db);
