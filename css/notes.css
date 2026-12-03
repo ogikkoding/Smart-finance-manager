@@ -1,242 +1,95 @@
 /* =====================================
-   OGIKFINANC - NOTES STYLE
-   Colorful Notes Cards
+   16. DARK MODE - NOTES
 ===================================== */
 
-/* =====================================
-   1. CARD UTAMA
-===================================== */
-
-.notes-card {
-  background: #ffffff;
-  border: none;
-  border-left: 4px solid #1cc88a;
-  border-radius: 10px;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
-  overflow: hidden;
+/* CARD UTAMA */
+body.dark-mode .notes-card {
+  background: #1f2937 !important;
+  border-left-color: #1cc88a;
 }
 
-/* =====================================
-   2. HEADER
-===================================== */
-
-.notes-header {
-  background: #ffffff;
-  padding: 18px 20px;
-  border-bottom: 1px solid #f1f1f1;
+/* HEADER */
+body.dark-mode .notes-header {
+  background: #1f2937 !important;
+  border-bottom-color: #374151;
 }
 
-.notes-header h4 {
-  color: #1cc88a;
-  font-size: 18px;
-  font-weight: 700;
-  margin: 0;
+body.dark-mode .notes-header h4 {
+  color: #34d399;
 }
 
-/* =====================================
-   3. BODY
-===================================== */
-
-.notes-body {
-  padding: 20px;
+/* BODY */
+body.dark-mode .notes-body {
+  background: #1f2937 !important;
+  color: #e5e7eb;
 }
 
-/* =====================================
-   4. FORM INPUT
-===================================== */
-
-.notes-input {
-  border-radius: 8px;
-  min-height: 110px;
-  resize: vertical;
-  font-size: 14px;
+/* INPUT */
+body.dark-mode .notes-input {
+  background: #273449 !important;
+  border-color: #4b5563 !important;
+  color: #f9fafb !important;
 }
 
-.notes-input:focus {
-  border-color: #1cc88a;
-  box-shadow: 0 0 0 0.15rem rgba(28, 200, 138, 0.15);
+body.dark-mode .notes-input::placeholder {
+  color: #9ca3af;
 }
 
-.notes-save {
-  border-radius: 7px;
-  font-weight: 600;
-  padding: 8px 16px;
+body.dark-mode .notes-input:focus {
+  border-color: #34d399 !important;
 }
 
-/* =====================================
-   5. GRID CATATAN
-===================================== */
-
-.notes-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
-  margin-top: 18px;
+/* CATATAN */
+body.dark-mode .notes-item {
+  background: #273449 !important;
+  border-left-color: #eab54a !important;
+  color: #e5e7eb;
 }
 
-/* =====================================
-   6. KOTAK CATATAN UTAMA
-===================================== */
-
-.notes-item {
-  background: #fff8e7;
-  border: none;
-  border-left: 5px solid #eab54a;
-  border-radius: 9px;
-  padding: 17px;
-  min-width: 0;
-  transition: all 0.2s ease;
+/* WARNA PEMBEDA CATATAN */
+body.dark-mode .notes-item:nth-child(4n + 1) {
+  border-left-color: #eab54a !important;
 }
 
-/* Warna Kuning */
-.notes-item:nth-child(4n + 1) {
-  background: #fff8e7;
-  border-left-color: #eab54a;
+body.dark-mode .notes-item:nth-child(4n + 2) {
+  border-left-color: #4299d0 !important;
 }
 
-/* Warna Biru */
-.notes-item:nth-child(4n + 2) {
-  background: #eaf5ff;
-  border-left-color: #4299d0;
+body.dark-mode .notes-item:nth-child(4n + 3) {
+  border-left-color: #de7793 !important;
 }
 
-/* Warna Pink */
-.notes-item:nth-child(4n + 3) {
-  background: #fcecf0;
-  border-left-color: #de7793;
+body.dark-mode .notes-item:nth-child(4n + 4) {
+  border-left-color: #54a66c !important;
 }
 
-/* Warna Hijau */
-.notes-item:nth-child(4n + 4) {
-  background: #eaf7ed;
-  border-left-color: #54a66c;
+/* ISI CATATAN */
+body.dark-mode .notes-content {
+  color: #e5e7eb;
 }
 
-/* =====================================
-   7. EFEK HOVER
-===================================== */
-
-.notes-item:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+/* TANGGAL */
+body.dark-mode .notes-date {
+  color: #9ca3af;
 }
 
-/* =====================================
-   8. ISI CATATAN
-===================================== */
-
-.notes-content {
-  color: #444444;
-  font-size: 14px;
-  line-height: 1.7;
-  overflow-wrap: anywhere;
-  margin-bottom: 15px;
+/* PEMISAH */
+body.dark-mode .notes-divider {
+  border-color: rgba(255, 255, 255, 0.12);
 }
 
-/* =====================================
-   9. TANGGAL CATATAN
-===================================== */
-
-.notes-date {
-  color: #777777;
-  font-size: 11px;
+/* FORM EDIT */
+body.dark-mode .notes-edit-area {
+  background: #273449 !important;
 }
 
-/* =====================================
-   10. PEMISAH
-===================================== */
-
-.notes-divider {
-  border-top: 1px solid rgba(0, 0, 0, 0.08);
-  margin: 13px 0;
+/* CATATAN KOSONG */
+body.dark-mode .notes-empty {
+  background: #273449;
+  border-color: #4b5563;
+  color: #9ca3af;
 }
 
-/* =====================================
-   11. TOMBOL AKSI
-===================================== */
-
-.notes-actions {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  flex-wrap: wrap;
-}
-
-.notes-actions .btn {
-  border-radius: 6px;
-  font-size: 12px;
-  padding: 5px 10px;
-}
-
-/* =====================================
-   12. FORM EDIT
-===================================== */
-
-.notes-edit-area {
-  border-radius: 7px;
-  resize: vertical;
-  background: rgba(255, 255, 255, 0.8);
-}
-
-.notes-edit-area:focus {
-  border-color: #1cc88a;
-  box-shadow: 0 0 0 0.15rem rgba(28, 200, 138, 0.15);
-}
-
-/* =====================================
-   13. CATATAN KOSONG
-===================================== */
-
-.notes-empty {
-  background: #f8faf9;
-  border: 1px dashed #d5e2da;
-  border-radius: 9px;
-  padding: 25px;
-  text-align: center;
-  color: #92999a;
-}
-
-.notes-empty i {
-  color: #1cc88a;
-}
-
-/* =====================================
-   14. RESPONSIVE TABLET
-===================================== */
-
-@media (max-width: 768px) {
-  .notes-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-  }
-
-  .notes-body {
-    padding: 15px;
-  }
-
-  .notes-item {
-    padding: 14px;
-  }
-}
-
-/* =====================================
-   15. RESPONSIVE MOBILE
-===================================== */
-
-@media (max-width: 576px) {
-  .notes-list {
-    grid-template-columns: 1fr;
-  }
-
-  .notes-header {
-    padding: 15px;
-  }
-
-  .notes-body {
-    padding: 12px;
-  }
-
-  .notes-item {
-    padding: 15px;
-  }
+body.dark-mode .notes-empty i {
+  color: #34d399;
 }

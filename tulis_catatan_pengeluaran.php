@@ -64,10 +64,13 @@
 				<label>Harga</label>
 
 				<input
-					type="number"
+					type="text"
 					name="harga"
-					class="form-control"
-					min="1"
+					id="harga"
+					class="form-control format-rupiah"
+					inputmode="numeric"
+					autocomplete="off"
+					placeholder="Masukkan harga..."
 					required>
 
 			</div>
@@ -133,3 +136,25 @@
 	</div>
 
 </div>
+
+<script>
+	document.addEventListener('DOMContentLoaded', function() {
+
+		const semuaInput = document.querySelectorAll('.format-rupiah');
+
+		semuaInput.forEach(function(input) {
+
+			input.addEventListener('input', function() {
+
+				// Ambil angka saja
+				let angka = this.value.replace(/\D/g, '');
+
+				// Format ribuan Indonesia
+				this.value = angka.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+
+			});
+
+		});
+
+	});
+</script>

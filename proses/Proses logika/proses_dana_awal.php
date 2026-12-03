@@ -28,7 +28,9 @@ $dataDana = mysqli_fetch_assoc($qDana);
 
 if ($action == "tambah") {
 
-    $jumlahTambah = (float) ($_POST['jumlah'] ?? 0);
+    // Hilangkan titik pemisah ribuan
+    $jumlahInput = $_POST['jumlah'] ?? '0';
+    $jumlahTambah = (int) str_replace('.', '', $jumlahInput);
 
     if ($jumlahTambah <= 0) {
         die("Jumlah dana tidak valid.");

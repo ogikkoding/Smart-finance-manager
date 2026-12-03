@@ -27,6 +27,9 @@ $url = isset($_GET['url']) ? $_GET['url'] : "";
   <link href="css/sb-admin-2.min.css" rel="stylesheet">
   <!-- DataTables -->
   <link href="vendor/datatables/dataTables.bootstrap4.min.css" rel="stylesheet">
+  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="css/sb-admin-2.min.css" rel="stylesheet">
+  <link href="css/user.css" rel="stylesheet">
 
 </head>
 
@@ -117,13 +120,24 @@ $url = isset($_GET['url']) ? $_GET['url'] : "";
 
         <!-- Navbar -->
         <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+
           <button class="btn btn-link d-md-none rounded-circle mr-3" id="sidebarToggleTop">
             <i class="fa fa-bars"></i>
           </button>
+
           <h4 class="text-primary font-weight-bold mb-0">
             SELAMAT DATANG DI OGIKFINANC
           </h4>
+
+          <!-- Tombol Dark Mode -->
+          <button type="button" id="darkModeToggle"
+            class="dark-mode-toggle ml-auto"
+            title="Aktifkan Dark Mode">
+            <i class="fas fa-moon" id="darkModeIcon"></i>
+          </button>
+
         </nav>
+
         <div class="container-fluid">
 
 
@@ -214,6 +228,7 @@ $url = isset($_GET['url']) ? $_GET['url'] : "";
   <script src="vendor/datatables/jquery.dataTables.min.js"></script>
   <script src="vendor/datatables/dataTables.bootstrap4.min.js"></script>
   <script src="js/demo/datatables-demo.js"></script>
+  <script src="js/user.js"></script>
 </body>
 
 </html>

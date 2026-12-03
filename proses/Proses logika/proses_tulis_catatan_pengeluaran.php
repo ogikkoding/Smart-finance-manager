@@ -1,5 +1,8 @@
 <?php
-session_start();
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
 require_once __DIR__ . '/../../database/koneksi.php';
 
 if (!isset($_SESSION['login'])) {
@@ -10,13 +13,22 @@ if (!isset($_SESSION['login'])) {
 $user_id = $_SESSION['id'];
 
 // Ambil data dari form
-$tanggal              = $_POST['tanggal'];
-$nama_barang          = mysqli_real_escape_string($conn, $_POST['nama_barang']);
-$lokasi               = mysqli_real_escape_string($conn, $_POST['lokasi']);
-$jenis_barang         = mysqli_real_escape_string($conn, $_POST['jenis_barang']);
-$harga                = (float) $_POST['harga'];
-$metode_pembayaran    = mysqli_real_escape_string($conn, $_POST['metode_pembayaran']);
-$catatan              = mysqli_real_escape_string($conn, $_POST['catatan']);
+$tanggal              = $_POST['tanggal'] ?? '';
+$nama_barang          = mysqli_real_escape_string($conn, $_POST['nama_barang'] ?? '');
+$lokasi               = mysqli_real_escape_string($conn, $_POST['lokasi'] ?? '');
+$jenis_barang         = mysqli_real_escape_string($conn, $_POST['jenis_barang'] ?? '');
+
+// Hilangkan titik pemisah ribuan
+$hargaInput = $_POST['harga'] ?? '0';
+$harga = (int) str_replace('.', '', $hargaInput);
+
+$metode_pembayaran    = mysqli_real_escape_string($conn, $_POST['metode_pembayaran'] ?? '');
+$catatan              = mysqli_real_escape_string($conn, $_POST['catatan'] ?? '');
+
+// Validasi harga
+if ($harga <= 0) {
+    die("Harga tidak valid.");
+}
 
 // Ambil dana aktif
 $qDana = mysqli_query($conn, "
